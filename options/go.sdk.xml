@@ -1,0 +1,15 @@
+<application>
+  <component name="GoSdkList">
+    <sdk-url>
+      <set>
+        <option value="file://$USER_HOME$/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.23.0.darwin-arm64" />
+        <option value="file://$USER_HOME$/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.23.1.darwin-arm64" />
+        <option value="file://$USER_HOME$/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.23.2.darwin-arm64" />
+        <option value="file://$USER_HOME$/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.23.4.darwin-arm64" />
+        <option value="file://$USER_HOME$/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.6.darwin-arm64" />
+        <option value="file:///opt/homebrew/opt/go/libexec" />
+        <option value="file:///usr/local/go" />
+      </set>
+    </sdk-url>
+  </component>
+</application>

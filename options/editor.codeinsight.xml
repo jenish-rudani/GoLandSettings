@@ -1,0 +1,6 @@
+<application>
+  <component name="Go">
+    <option name="renamePackageOnDirectoryRenaming" value="YES" />
+    <option name="renameSearchNonCodeForVariable" value="true" />
+  </component>
+</application>

@@ -1,0 +1,6 @@
+<application>
+  <component name="IntentionManagerSettings">
+    <ignoreAction name="Go/Specify type explicitly" />
+    <ignoreAction name="AI Assistant/Fix with AI" />
+  </component>
+</application>

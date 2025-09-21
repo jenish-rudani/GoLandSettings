@@ -1,0 +1,8 @@
+com.markskelton.one-dark-theme
+com.thvardhan.gradianto
+com.samdark.intellij-visual-studio-code-dark-plus
+com.github.copilot
+izhangzhihao.rainbow.brackets
+intellij.prettierJS
+org.q2276225819.goerrorfold
+zielu.gittoolbox
